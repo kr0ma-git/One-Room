@@ -1,0 +1,5 @@
+Backend Guide (Node + Express + Mongo):
+https://www.youtube.com/watch?v=KOutPbKc9UM
+
+Project Structure Guide:
+https://medium.com/@sundararajanselvarasu/how-to-structure-a-mern-stack-project-like-a-professional-fe868d66ee63
