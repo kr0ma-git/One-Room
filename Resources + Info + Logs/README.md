@@ -1,13 +1,25 @@
-## Note: When working on the actual app, work within the chat-app directory.
+# Note:
 
-- Features should be added through branching (ex. "features/{feature-name}") for minimizing conflicts and confusion.
+When working on the actual app, work within the `chat-app` directory.
+
+---
+
+## Branching Guidelines
+
+Features should be developed using separate branches to minimize conflicts and maintain clarity.
+
+**Branch naming convention:**
+
+feature/{feature-name} (Ex. feature/authentication)
+
+## Commit History
 
 ### Initial Commit (main)
 
 #### Server Status
 
-Server setup in progress:
+The server setup is currently in progress:
 
 - Express initialized
-- Mongo connection (partial, Mongo Atlas database needs to be made)
+- MongoDB connection (partial, MongoDB Atlas database still needs to be set up)
 - Routes not yet implemented
