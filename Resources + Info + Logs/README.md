@@ -21,5 +21,14 @@ feature/{feature-name} (Ex. feature/authentication)
 The server setup is currently in progress:
 
 - Express initialized
-- MongoDB connection (partial, MongoDB Atlas database still needs to be set up)
-- Routes not yet implemented
+- MongoDB connection completed
+- Routes implemented
+- User Registration, Login, and Logout API Endpoints Implemented
+
+#### API Endpoints
+
+User Route: "/api/v1/users" with endpoints:
+
+- "/register", user registration (@param String username, @param String email, @param String password)
+- "/login", user login (@param String email, @param String password)
+- "/logout", user logout (@param String email)

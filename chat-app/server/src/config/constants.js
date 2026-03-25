@@ -1,3 +1,3 @@
 // Constant variables and their values for easier accessing or refactoring.
 
-export const DB_NAME = "to-be-defined";
+export const DB_NAME = "one-room";
