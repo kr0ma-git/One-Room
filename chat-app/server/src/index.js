@@ -1,4 +1,4 @@
-// Starts the backend server.
+// Starts the express server.
 
 import dotenv from "dotenv";
 import connectDB from "./config/database.js";
@@ -23,7 +23,7 @@ const startServer = async () => {
             console.log(`Server is running on port: ${process.env.PORT}`)
         })
     } catch (error) {
-        console.log("MongoDB connection failed: ", err) ;
+        console.log("MongoDB connection failed: ", error) ;
     }
 }
 
