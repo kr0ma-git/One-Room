@@ -12,9 +12,7 @@ Features should be developed using separate branches to minimize conflicts and m
 
 feature/{feature-name} (Ex. feature/authentication)
 
-## Commit History
-
-### Initial Commit (main)
+## Updates
 
 #### Server Status
 
